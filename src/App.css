@@ -1,0 +1,138 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow: hidden;
+  isolation: isolate;
+  background: #343a32;
+}
+
+.hero__video,
+.hero__shade {
+  position: absolute;
+  inset: 0;
+}
+
+.hero__video {
+  overflow: hidden;
+  z-index: -2;
+  pointer-events: none;
+}
+
+.hero__video iframe {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 56.25vw;
+  min-width: 177.78vh;
+  min-height: 100%;
+  border: 0;
+  transform: translate(-50%, -50%);
+}
+
+.hero__shade {
+  z-index: -1;
+  background: linear-gradient(180deg, rgba(18, 24, 19, .45), rgba(18, 24, 19, .24) 45%, rgba(18, 24, 19, .5));
+}
+
+.hero__content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: clamp(24px, 3.2vw, 52px);
+}
+
+.hero__topline,
+.hero__bottomline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(30px, 3vw, 42px);
+  letter-spacing: -.08em;
+  line-height: 1;
+}
+
+.brand__dot {
+  color: #d7ddc7;
+}
+
+.eyebrow,
+.hero__intro,
+.hero__bottomline {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: .19em;
+  text-transform: uppercase;
+}
+
+.hero__center {
+  padding: 75px 0;
+  text-align: center;
+}
+
+.hero__symbol {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  margin: 0 auto 34px;
+  border: 1px solid rgba(247, 245, 237, .7);
+  border-radius: 50%;
+}
+
+.hero__symbol span {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #f7f5ed;
+}
+
+.hero__intro {
+  margin: 0 0 22px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(56px, 7.7vw, 124px);
+  font-weight: 400;
+  letter-spacing: -.055em;
+  line-height: .96;
+}
+
+.hero h1 em {
+  font-weight: 400;
+}
+
+.hero__bottomline {
+  gap: 20px;
+  font-size: 9px;
+}
+
+.hero__bottom-mark {
+  font-size: 20px;
+  line-height: 1;
+}
+
+@media (max-width: 600px) {
+  .eyebrow,
+  .hero__bottomline {
+    font-size: 8px;
+    letter-spacing: .13em;
+  }
+
+  .hero__center {
+    padding: 64px 0;
+  }
+
+  .hero h1 {
+    font-size: clamp(49px, 12vw, 72px);
+  }
+}
